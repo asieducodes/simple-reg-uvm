@@ -1,0 +1,14 @@
+# QuestaSim / ModelSim outputs
+sim/*
+!sim/.gitkeep
+work/
+transcript
+vsim.wlf
+*.vstf
+*.ucdb
+*.log
+
+# OS and Editor files
+.vscode/
+Thumbs.db
+.DS_Store
